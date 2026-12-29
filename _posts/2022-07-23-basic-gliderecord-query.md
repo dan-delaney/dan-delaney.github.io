@@ -19,7 +19,7 @@ if ( incGR.hasNext() ) {
 }
 {% endhighlight %}
 
-GlideAggregate example for counting the number of computers by location:
+**GlideAggregate** example for counting the number of computers by location:
 
 {% highlight javascript linenos %}
 var ga = new GlideAggregate('cmdb_ci_computer');
